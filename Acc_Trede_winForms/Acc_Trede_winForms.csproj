@@ -76,6 +76,9 @@
     <Compile Include="Models\CCB.cs">
       <SubType>Component</SubType>
     </Compile>
+    <Compile Include="Models\Ccmb\CComboBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="Models\CDGV\CDGV.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -141,6 +144,7 @@
       <DependentUpon>test.cs</DependentUpon>
     </EmbeddedResource>
     <None Include=".editorconfig" />
+    <None Include="app.config.example" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>

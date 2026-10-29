@@ -88,7 +88,7 @@ namespace Acc_Trede_winForms.Entities
 
                 if (r.IsFailure)
                 { CMsgB.Show("خطأ", r.Error, showCancelButton: false); return; }
-                CMsgB.Show("ناجح", "تم إضافة العميل بنجاح.", 0);
+                CMsgB.Show(this, "ناجح", "تم إضافة العميل بنجاح.", 0);
             }
             else // for update 
             {
@@ -100,7 +100,7 @@ namespace Acc_Trede_winForms.Entities
 
                 if (r.IsFailure)
                 { CMsgB.Show("خطأ", r.Error, showCancelButton: false); return; }
-                CMsgB.Show("ناجح", "تم تحديث العميل بنجاح.", 0);
+                CMsgB.Show(this, "ناجح", "تم تحديث العميل بنجاح.", 0);
             }
             refresh();
             ResetAndCloseAddPanel();
@@ -189,7 +189,7 @@ namespace Acc_Trede_winForms.Entities
             Result<List<clsCustomers_BLL>> r = clsCustomers_BLL.GetAllCustomers();
             if (r.IsFailure)
             {
-                CMsgB.Show("", r.Error, 0);
+                CMsgB.Show(this, "", r.Error, 0);
                 return;
             }
             _originalCustomersList = r.Value.OrderBy(c => c.CustomerID).ToList();
@@ -297,7 +297,7 @@ namespace Acc_Trede_winForms.Entities
                     return;
                 }
 
-                CMsgB.Show("ناجح", $"تم حذف العميل \u200F{{ {s} }}\u200F بنجاح", 0);
+                CMsgB.Show(this, "ناجح", $"تم حذف العميل \u200F{{ {s} }}\u200F بنجاح", 0);
                 btnRefresh.PerformClick();
             }
         }

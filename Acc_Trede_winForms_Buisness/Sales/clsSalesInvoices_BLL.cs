@@ -89,7 +89,7 @@ namespace Acc_Trede_winForms_Buisness.Sales
             Result r = new clsSalesValidator().Validate(this).ToResult();
             if (r.IsFailure)
                 return r;
-
+            // make helper method to create a num 
             Result<int> res = clsSalesInvoices_DAL.InsertSalesInvoice(
                 this.InvoiceNumber,
                 this.CreatedBy,

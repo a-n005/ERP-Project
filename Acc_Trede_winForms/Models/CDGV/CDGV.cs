@@ -22,6 +22,7 @@ namespace Acc_Trede_winForms.Models.CDGV
 
         public event Action<string, int> ActionButtonClick;
 
+        public bool AllowHeaderSort { get; set; } = true;
         public int Count => this.Grid.Rows.Count;
 
 
@@ -436,6 +437,8 @@ namespace Acc_Trede_winForms.Models.CDGV
 
         private void Grid_ColumnHeaderMouseClick(object sender, DataGridViewCellMouseEventArgs e)
         {
+            if (!AllowHeaderSort) return;
+
             var dataSource = this.Grid.DataSource;
             if (dataSource == null) return;
 

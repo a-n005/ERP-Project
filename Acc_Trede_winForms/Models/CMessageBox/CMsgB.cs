@@ -15,9 +15,10 @@ namespace Acc_Trede_winForms.Models.CMessageBox
             msgBox.SetButton(Color.FromArgb(141, 129, 240), null, 10, 2);
             return msgBox.ShowDialog();
         }
-        public static void Show(string title, string message, short ms)
+        public static void Show(IWin32Window owner, string title, string message, short ms)
         {
             var msgBox = new CMsgBox(title, message, false, false);
+            //msgBox.BringToFront();
             msgBox.SetFore(Color.FromArgb(64, 64, 64), Color.FromArgb(108, 92, 231), Color.FromArgb(108, 92, 231));
             msgBox.SetPanelColor(null, null, null, true, true
                 );
@@ -55,7 +56,7 @@ namespace Acc_Trede_winForms.Models.CMessageBox
             };
 
             clockTimer.Start();
-            msgBox.Show();
+            msgBox.Show(owner);
         }
     }
 }

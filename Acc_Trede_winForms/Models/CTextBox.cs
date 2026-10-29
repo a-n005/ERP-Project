@@ -66,6 +66,8 @@ namespace Acc_Trede_winForms.Models
 
         #region -> Properties
 
+        public bool SelectAllOnFocus { get; set; } = false;
+
         // Add these properties inside CTextBox.cs
         [Browsable(false)]
         public int SelectionStart
@@ -334,7 +336,7 @@ namespace Acc_Trede_winForms.Models
         {
             base.OnGotFocus(e);
             this.textBox1.Focus();
-            SelectEnd(); // Unselects text and moves cursor to end
+            SelectEnd();
         }
 
         protected override void OnResize(EventArgs e)
@@ -536,13 +538,20 @@ namespace Acc_Trede_winForms.Models
         #region -> Private methods
         private void TextBox1_Enter(object sender, EventArgs e)
         {
-            // Prevent WinForms from auto-highlighting the text on focus
             this.BeginInvoke(new Action(() =>
             {
                 if (this.textBox1 != null)
                 {
-                    this.textBox1.SelectionStart = this.textBox1.Text.Length;
-                    this.textBox1.SelectionLength = 0;
+                    if (SelectAllOnFocus)
+                    {
+                        this.textBox1.SelectAll();
+                    }
+                    else
+                    {
+                        // السلوك الأصلي يفضل كما هو
+                        this.textBox1.SelectionStart = this.textBox1.Text.Length;
+                        this.textBox1.SelectionLength = 0;
+                    }
                 }
             }));
         }

@@ -37,7 +37,6 @@ namespace Acc_Trede_winForms_Buisness.Sales
                     _quantity = value;
                     OnPropertyChanged(nameof(Quantity));
                     OnPropertyChanged(nameof(LineTotal));
-                    OnPropertyChanged(nameof(Tax));
                 }
             }
         }
@@ -58,7 +57,7 @@ namespace Acc_Trede_winForms_Buisness.Sales
             }
         }
         public decimal LineTotal => Quantity * UnitPrice;
-        public decimal Tax => (UnitPrice * 0.15m)* Quantity;
+        public decimal Tax => (UnitPrice * 0.15m);
 
         public static string[] HideColumns => new string[] { "DetailID", "InvoiceID", "CostPriceAtSale", "ProductID" };
         #endregion
