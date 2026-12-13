@@ -33,13 +33,13 @@
             this.panel1 = new System.Windows.Forms.Panel();
             this.lblTime = new System.Windows.Forms.Label();
             this.pList = new System.Windows.Forms.Panel();
+            this.pScreen = new System.Windows.Forms.Panel();
             this.cBtn7 = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.cBtn6 = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.cBtn5 = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.cBtn4 = new Acc_Trede_winForms.Models.CButton.CBtn();
-            this.pScreen = new System.Windows.Forms.Panel();
             this.btnCustomers = new Acc_Trede_winForms.Models.CButton.CBtn();
-            this.cBtn2 = new Acc_Trede_winForms.Models.CButton.CBtn();
+            this.btnCashier = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.btnHide = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.btnLogout = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.btnMinimized = new Acc_Trede_winForms.Models.CButton.CBtn();
@@ -65,8 +65,9 @@
             this.panel1.Controls.Add(this.lblTime);
             this.panel1.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel1.Location = new System.Drawing.Point(0, 0);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(800, 23);
+            this.panel1.Size = new System.Drawing.Size(1067, 28);
             this.panel1.TabIndex = 8;
             this.panel1.MouseDown += new System.Windows.Forms.MouseEventHandler(this.panel1_MouseDown);
             // 
@@ -75,9 +76,10 @@
             this.lblTime.AutoSize = true;
             this.lblTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTime.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.lblTime.Location = new System.Drawing.Point(13, 4);
+            this.lblTime.Location = new System.Drawing.Point(17, 5);
+            this.lblTime.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblTime.Name = "lblTime";
-            this.lblTime.Size = new System.Drawing.Size(101, 16);
+            this.lblTime.Size = new System.Drawing.Size(123, 20);
             this.lblTime.TabIndex = 0;
             this.lblTime.Text = "date and time";
             // 
@@ -89,13 +91,23 @@
             this.pList.Controls.Add(this.cBtn5);
             this.pList.Controls.Add(this.cBtn4);
             this.pList.Controls.Add(this.btnCustomers);
-            this.pList.Controls.Add(this.cBtn2);
+            this.pList.Controls.Add(this.btnCashier);
             this.pList.Controls.Add(this.btnHide);
             this.pList.Dock = System.Windows.Forms.DockStyle.Right;
-            this.pList.Location = new System.Drawing.Point(607, 23);
+            this.pList.Location = new System.Drawing.Point(810, 28);
+            this.pList.Margin = new System.Windows.Forms.Padding(4);
             this.pList.Name = "pList";
-            this.pList.Size = new System.Drawing.Size(193, 427);
+            this.pList.Size = new System.Drawing.Size(257, 526);
             this.pList.TabIndex = 10;
+            // 
+            // pScreen
+            // 
+            this.pScreen.BackColor = System.Drawing.Color.Transparent;
+            this.pScreen.Location = new System.Drawing.Point(0, 28);
+            this.pScreen.Margin = new System.Windows.Forms.Padding(4);
+            this.pScreen.Name = "pScreen";
+            this.pScreen.Size = new System.Drawing.Size(743, 526);
+            this.pScreen.TabIndex = 7;
             // 
             // cBtn7
             // 
@@ -114,13 +126,14 @@
             this.cBtn7.Icon = null;
             this.cBtn7.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
             this.cBtn7.IconSize = new System.Drawing.Size(30, 30);
-            this.cBtn7.Location = new System.Drawing.Point(0, 252);
+            this.cBtn7.Location = new System.Drawing.Point(0, 312);
+            this.cBtn7.Margin = new System.Windows.Forms.Padding(4);
             this.cBtn7.Name = "cBtn7";
             this.cBtn7.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
             this.cBtn7.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.cBtn7.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.Bottom;
             this.cBtn7.ShowFocusBorder = true;
-            this.cBtn7.Size = new System.Drawing.Size(193, 42);
+            this.cBtn7.Size = new System.Drawing.Size(257, 52);
             this.cBtn7.TabIndex = 6;
             this.cBtn7.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
             this.cBtn7.UseVisualStyleBackColor = false;
@@ -142,13 +155,14 @@
             this.cBtn6.Icon = null;
             this.cBtn6.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
             this.cBtn6.IconSize = new System.Drawing.Size(30, 30);
-            this.cBtn6.Location = new System.Drawing.Point(0, 210);
+            this.cBtn6.Location = new System.Drawing.Point(0, 260);
+            this.cBtn6.Margin = new System.Windows.Forms.Padding(4);
             this.cBtn6.Name = "cBtn6";
             this.cBtn6.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
             this.cBtn6.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.cBtn6.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.Bottom;
             this.cBtn6.ShowFocusBorder = true;
-            this.cBtn6.Size = new System.Drawing.Size(193, 42);
+            this.cBtn6.Size = new System.Drawing.Size(257, 52);
             this.cBtn6.TabIndex = 5;
             this.cBtn6.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
             this.cBtn6.UseVisualStyleBackColor = false;
@@ -170,13 +184,14 @@
             this.cBtn5.Icon = null;
             this.cBtn5.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
             this.cBtn5.IconSize = new System.Drawing.Size(30, 30);
-            this.cBtn5.Location = new System.Drawing.Point(0, 168);
+            this.cBtn5.Location = new System.Drawing.Point(0, 208);
+            this.cBtn5.Margin = new System.Windows.Forms.Padding(4);
             this.cBtn5.Name = "cBtn5";
             this.cBtn5.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
             this.cBtn5.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.cBtn5.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.Bottom;
             this.cBtn5.ShowFocusBorder = true;
-            this.cBtn5.Size = new System.Drawing.Size(193, 42);
+            this.cBtn5.Size = new System.Drawing.Size(257, 52);
             this.cBtn5.TabIndex = 4;
             this.cBtn5.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
             this.cBtn5.UseVisualStyleBackColor = false;
@@ -198,24 +213,17 @@
             this.cBtn4.Icon = null;
             this.cBtn4.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
             this.cBtn4.IconSize = new System.Drawing.Size(30, 30);
-            this.cBtn4.Location = new System.Drawing.Point(0, 126);
+            this.cBtn4.Location = new System.Drawing.Point(0, 156);
+            this.cBtn4.Margin = new System.Windows.Forms.Padding(4);
             this.cBtn4.Name = "cBtn4";
             this.cBtn4.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
             this.cBtn4.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.cBtn4.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.Bottom;
             this.cBtn4.ShowFocusBorder = true;
-            this.cBtn4.Size = new System.Drawing.Size(193, 42);
+            this.cBtn4.Size = new System.Drawing.Size(257, 52);
             this.cBtn4.TabIndex = 3;
             this.cBtn4.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
             this.cBtn4.UseVisualStyleBackColor = false;
-            // 
-            // pScreen
-            // 
-            this.pScreen.BackColor = System.Drawing.Color.Transparent;
-            this.pScreen.Location = new System.Drawing.Point(0, 23);
-            this.pScreen.Name = "pScreen";
-            this.pScreen.Size = new System.Drawing.Size(557, 427);
-            this.pScreen.TabIndex = 7;
             // 
             // btnCustomers
             // 
@@ -234,47 +242,51 @@
             this.btnCustomers.Icon = global::Acc_Trede_winForms.Properties.Resources.People;
             this.btnCustomers.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnCustomers.IconSize = new System.Drawing.Size(30, 30);
-            this.btnCustomers.Location = new System.Drawing.Point(0, 84);
+            this.btnCustomers.Location = new System.Drawing.Point(0, 104);
+            this.btnCustomers.Margin = new System.Windows.Forms.Padding(4);
             this.btnCustomers.Name = "btnCustomers";
             this.btnCustomers.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
             this.btnCustomers.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.btnCustomers.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.Bottom;
             this.btnCustomers.ShowFocusBorder = true;
-            this.btnCustomers.Size = new System.Drawing.Size(193, 42);
+            this.btnCustomers.Size = new System.Drawing.Size(257, 52);
             this.btnCustomers.TabIndex = 2;
             this.btnCustomers.Text = "العملاء";
             this.btnCustomers.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
             this.btnCustomers.UseVisualStyleBackColor = false;
             this.btnCustomers.Click += new System.EventHandler(this.btnCustomers_Click);
             // 
-            // cBtn2
+            // btnCashier
             // 
-            this.cBtn2.BackColor = System.Drawing.Color.Transparent;
-            this.cBtn2.BackgroundColor = System.Drawing.Color.Transparent;
-            this.cBtn2.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.cBtn2.BorderRadius = 3;
-            this.cBtn2.BorderSize = 2;
-            this.cBtn2.Dock = System.Windows.Forms.DockStyle.Top;
-            this.cBtn2.FlatAppearance.BorderSize = 0;
-            this.cBtn2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cBtn2.FocusBorderSize = 1;
-            this.cBtn2.FocusColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.cBtn2.Font = new System.Drawing.Font("Simplified Arabic", 15.75F, System.Drawing.FontStyle.Bold);
-            this.cBtn2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.cBtn2.Icon = global::Acc_Trede_winForms.Properties.Resources.Cashier_Machine;
-            this.cBtn2.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
-            this.cBtn2.IconSize = new System.Drawing.Size(30, 30);
-            this.cBtn2.Location = new System.Drawing.Point(0, 42);
-            this.cBtn2.Name = "cBtn2";
-            this.cBtn2.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
-            this.cBtn2.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.cBtn2.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.Bottom;
-            this.cBtn2.ShowFocusBorder = true;
-            this.cBtn2.Size = new System.Drawing.Size(193, 42);
-            this.cBtn2.TabIndex = 1;
-            this.cBtn2.Text = "الكاشير";
-            this.cBtn2.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.cBtn2.UseVisualStyleBackColor = false;
+            this.btnCashier.BackColor = System.Drawing.Color.Transparent;
+            this.btnCashier.BackgroundColor = System.Drawing.Color.Transparent;
+            this.btnCashier.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.btnCashier.BorderRadius = 3;
+            this.btnCashier.BorderSize = 2;
+            this.btnCashier.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnCashier.FlatAppearance.BorderSize = 0;
+            this.btnCashier.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnCashier.FocusBorderSize = 1;
+            this.btnCashier.FocusColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.btnCashier.Font = new System.Drawing.Font("Simplified Arabic", 15.75F, System.Drawing.FontStyle.Bold);
+            this.btnCashier.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.btnCashier.Icon = global::Acc_Trede_winForms.Properties.Resources.Cashier_Machine;
+            this.btnCashier.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnCashier.IconSize = new System.Drawing.Size(30, 30);
+            this.btnCashier.Location = new System.Drawing.Point(0, 52);
+            this.btnCashier.Margin = new System.Windows.Forms.Padding(4);
+            this.btnCashier.Name = "btnCashier";
+            this.btnCashier.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
+            this.btnCashier.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+            this.btnCashier.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.Bottom;
+            this.btnCashier.ShowFocusBorder = true;
+            this.btnCashier.Size = new System.Drawing.Size(257, 52);
+            this.btnCashier.TabIndex = 1;
+            this.btnCashier.Tag = "";
+            this.btnCashier.Text = "الكاشير";
+            this.btnCashier.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.btnCashier.UseVisualStyleBackColor = false;
+            this.btnCashier.Click += new System.EventHandler(this.btnCashier_Click);
             // 
             // btnHide
             // 
@@ -294,12 +306,13 @@
             this.btnHide.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnHide.IconSize = new System.Drawing.Size(30, 30);
             this.btnHide.Location = new System.Drawing.Point(0, 0);
+            this.btnHide.Margin = new System.Windows.Forms.Padding(4);
             this.btnHide.Name = "btnHide";
             this.btnHide.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
             this.btnHide.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.btnHide.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.Bottom;
             this.btnHide.ShowFocusBorder = true;
-            this.btnHide.Size = new System.Drawing.Size(193, 42);
+            this.btnHide.Size = new System.Drawing.Size(257, 52);
             this.btnHide.TabIndex = 0;
             this.btnHide.Text = "اخفاء";
             this.btnHide.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
@@ -322,12 +335,13 @@
             this.btnLogout.Icon = global::Acc_Trede_winForms.Properties.Resources.Logout;
             this.btnLogout.IconAlignment = System.Drawing.ContentAlignment.MiddleCenter;
             this.btnLogout.IconSize = new System.Drawing.Size(15, 15);
-            this.btnLogout.Location = new System.Drawing.Point(654, 1);
+            this.btnLogout.Location = new System.Drawing.Point(872, 1);
+            this.btnLogout.Margin = new System.Windows.Forms.Padding(4);
             this.btnLogout.Name = "btnLogout";
             this.btnLogout.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
             this.btnLogout.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.All;
             this.btnLogout.ShowFocusBorder = true;
-            this.btnLogout.Size = new System.Drawing.Size(24, 19);
+            this.btnLogout.Size = new System.Drawing.Size(32, 23);
             this.btnLogout.TabIndex = 1;
             this.btnLogout.TabStop = false;
             this.btnLogout.TextColor = System.Drawing.Color.White;
@@ -351,12 +365,13 @@
             this.btnMinimized.Icon = global::Acc_Trede_winForms.Properties.Resources.Minimized;
             this.btnMinimized.IconAlignment = System.Drawing.ContentAlignment.MiddleCenter;
             this.btnMinimized.IconSize = new System.Drawing.Size(15, 15);
-            this.btnMinimized.Location = new System.Drawing.Point(713, 2);
+            this.btnMinimized.Location = new System.Drawing.Point(951, 2);
+            this.btnMinimized.Margin = new System.Windows.Forms.Padding(4);
             this.btnMinimized.Name = "btnMinimized";
             this.btnMinimized.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
             this.btnMinimized.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.All;
             this.btnMinimized.ShowFocusBorder = true;
-            this.btnMinimized.Size = new System.Drawing.Size(24, 19);
+            this.btnMinimized.Size = new System.Drawing.Size(32, 23);
             this.btnMinimized.TabIndex = 1;
             this.btnMinimized.TabStop = false;
             this.btnMinimized.TextColor = System.Drawing.Color.White;
@@ -380,12 +395,13 @@
             this.btnMaximized.Icon = global::Acc_Trede_winForms.Properties.Resources.Restore_Down;
             this.btnMaximized.IconAlignment = System.Drawing.ContentAlignment.MiddleCenter;
             this.btnMaximized.IconSize = new System.Drawing.Size(15, 15);
-            this.btnMaximized.Location = new System.Drawing.Point(743, 2);
+            this.btnMaximized.Location = new System.Drawing.Point(991, 2);
+            this.btnMaximized.Margin = new System.Windows.Forms.Padding(4);
             this.btnMaximized.Name = "btnMaximized";
             this.btnMaximized.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
             this.btnMaximized.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.All;
             this.btnMaximized.ShowFocusBorder = true;
-            this.btnMaximized.Size = new System.Drawing.Size(24, 19);
+            this.btnMaximized.Size = new System.Drawing.Size(32, 23);
             this.btnMaximized.TabIndex = 1;
             this.btnMaximized.TabStop = false;
             this.btnMaximized.TextColor = System.Drawing.Color.White;
@@ -409,12 +425,13 @@
             this.cBtn1.Icon = global::Acc_Trede_winForms.Properties.Resources.Close;
             this.cBtn1.IconAlignment = System.Drawing.ContentAlignment.MiddleCenter;
             this.cBtn1.IconSize = new System.Drawing.Size(15, 15);
-            this.cBtn1.Location = new System.Drawing.Point(773, 2);
+            this.cBtn1.Location = new System.Drawing.Point(1031, 2);
+            this.cBtn1.Margin = new System.Windows.Forms.Padding(4);
             this.cBtn1.Name = "cBtn1";
             this.cBtn1.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
             this.cBtn1.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.All;
             this.cBtn1.ShowFocusBorder = true;
-            this.cBtn1.Size = new System.Drawing.Size(24, 19);
+            this.cBtn1.Size = new System.Drawing.Size(32, 23);
             this.cBtn1.TabIndex = 1;
             this.cBtn1.TabStop = false;
             this.cBtn1.TextColor = System.Drawing.Color.White;
@@ -423,15 +440,16 @@
             // 
             // frmMain
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(46)))));
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(1067, 554);
             this.Controls.Add(this.pScreen);
             this.Controls.Add(this.pList);
             this.Controls.Add(this.panel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.MinimumSize = new System.Drawing.Size(800, 450);
+            this.Margin = new System.Windows.Forms.Padding(4);
+            this.MinimumSize = new System.Drawing.Size(1067, 554);
             this.Name = "frmMain";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Login";
@@ -460,6 +478,6 @@
         private Models.CButton.CBtn cBtn5;
         private Models.CButton.CBtn cBtn4;
         private Models.CButton.CBtn btnCustomers;
-        private Models.CButton.CBtn cBtn2;
+        private Models.CButton.CBtn btnCashier;
     }
 }

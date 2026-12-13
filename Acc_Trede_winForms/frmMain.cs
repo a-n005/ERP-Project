@@ -1,4 +1,5 @@
 ﻿using Acc_Trade_Core;
+using Acc_Trede_winForms.Cashier;
 using Acc_Trede_winForms.Entities;
 using Acc_Trede_winForms.Models;
 using Acc_Trede_winForms.Models.CButton;
@@ -23,6 +24,8 @@ namespace Acc_Trede_winForms
     public partial class frmMain : Form
     {
         #region Constructors & Properties
+        private ucCashier cashierScreen = new ucCashier();
+
         public frmMain()
         {
             InitializeComponent();
@@ -144,10 +147,17 @@ namespace Acc_Trede_winForms
         private void pListInLoad()
         {
             pList.Paint += (s, ev) => p_Paint(pList, ev, null, 2, false, false, true);
+
         }
-        private void btnCustomers_Click(object sender, EventArgs e)
-        {
+        private void btnCustomers_Click(object sender, EventArgs e) =>
             ShowScreen(new ucCustomers(), "customers");
+        private void btnCashier_Click(object sender, EventArgs e)
+        {
+            cashierScreen.refreshCustomer();
+            ShowScreen(cashierScreen, "Cashier");
+
+            cashierScreen.AddCustomerRequested -= (s, ev) => AddCustomerR();
+            cashierScreen.AddCustomerRequested += (s, ev) => AddCustomerR();
         }
         private void btnHide_Click(object sender, EventArgs e)
         {
@@ -158,7 +168,7 @@ namespace Acc_Trede_winForms
                 foreach (Control item in pList.Controls)
                     if (item is CBtn btn)
                     {
-                        if (btn.Tag == null && !string.IsNullOrEmpty(btn.Text))
+                        if (string.IsNullOrEmpty(btn.Tag?.ToString()) && !string.IsNullOrEmpty(btn.Text))
                             btn.Tag = btn.Text;
 
                         btn.Text = string.Empty;
@@ -180,7 +190,16 @@ namespace Acc_Trede_winForms
         #endregion
 
         #region Helpers
-
+        private void AddCustomerR()
+        {
+            ShowScreen(new ucCustomers(onAddRequested:
+                newId =>
+                {
+                    btnCashier.PerformClick();
+                    cashierScreen.refreshCustomer(newId);
+                }), "customers");
+            
+        }
         //private bool FocusControlRecursive(Control container, string controlName)
         //{
         //    foreach (Control ctrl in container.Controls)
@@ -282,5 +301,6 @@ namespace Acc_Trede_winForms
         private const int WM_NCLBUTTONDOWN = 0xA1;
         private const int HT_CAPTION = 0x2;
         #endregion
+
     }
 }

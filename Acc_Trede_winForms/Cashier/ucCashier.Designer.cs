@@ -55,6 +55,7 @@
             this.btnReturn = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.btnAdd = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.toolTip1 = new Acc_Trede_winForms.Models.CToolTip.CToolTip();
+            this.btnAddCustomer = new Acc_Trede_winForms.Models.CButton.CBtn();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.pCarts.SuspendLayout();
             this.pDetails.SuspendLayout();
@@ -237,6 +238,7 @@
             // 
             // pDetails
             // 
+            this.pDetails.Controls.Add(this.btnAddCustomer);
             this.pDetails.Controls.Add(this.cmbClient);
             this.pDetails.Controls.Add(this.btnAddInvoice);
             this.pDetails.Controls.Add(this.txtDiscount);
@@ -270,19 +272,20 @@
             this.cmbClient.ListAlternateColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(42)))));
             this.cmbClient.ListBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(24)))), ((int)(((byte)(36)))));
             this.cmbClient.ListSelectionColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.cmbClient.Location = new System.Drawing.Point(21, 34);
+            this.cmbClient.Location = new System.Drawing.Point(3, 34);
             this.cmbClient.MaxDropDownItems = 6;
             this.cmbClient.Name = "cmbClient";
             this.cmbClient.PlaceholderText = "أختيار عميل";
             this.cmbClient.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.cmbClient.ShowSubInText = true;
-            this.cmbClient.Size = new System.Drawing.Size(220, 36);
+            this.cmbClient.Size = new System.Drawing.Size(215, 36);
             this.cmbClient.SubDisplayMember = "";
             this.cmbClient.TabIndex = 7;
             this.cmbClient.ValueMember = "";
             // 
             // btnAddInvoice
             // 
+            this.btnAddInvoice.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.btnAddInvoice.BackColor = System.Drawing.Color.Transparent;
             this.btnAddInvoice.BackgroundColor = System.Drawing.Color.Transparent;
             this.btnAddInvoice.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
@@ -311,7 +314,7 @@
             // 
             // txtDiscount
             // 
-            this.txtDiscount.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtDiscount.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.txtDiscount.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(46)))));
             this.txtDiscount.BorderColor = System.Drawing.Color.MediumSlateBlue;
             this.txtDiscount.BorderFocusColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
@@ -344,6 +347,7 @@
             // 
             // lblNetTotassl
             // 
+            this.lblNetTotassl.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.lblNetTotassl.AutoSize = true;
             this.lblNetTotassl.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblNetTotassl.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
@@ -357,6 +361,7 @@
             // 
             // label5
             // 
+            this.label5.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
@@ -370,6 +375,7 @@
             // 
             // label2
             // 
+            this.label2.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
@@ -383,6 +389,7 @@
             // 
             // lblTotal
             // 
+            this.lblTotal.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.lblTotal.AutoSize = true;
             this.lblTotal.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTotal.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
@@ -395,6 +402,7 @@
             // 
             // label1
             // 
+            this.label1.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
@@ -408,6 +416,7 @@
             // 
             // lblTax
             // 
+            this.lblTax.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.lblTax.AutoSize = true;
             this.lblTax.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTax.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
@@ -420,6 +429,7 @@
             // 
             // lblNetTotal
             // 
+            this.lblNetTotal.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.lblNetTotal.AutoSize = true;
             this.lblNetTotal.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblNetTotal.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
@@ -445,6 +455,8 @@
             // 
             // txtSearch
             // 
+            this.txtSearch.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.txtSearch.BackColor = System.Drawing.Color.Transparent;
             this.txtSearch.BorderColor = System.Drawing.Color.MediumSlateBlue;
             this.txtSearch.BorderFocusColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
@@ -470,7 +482,6 @@
             this.txtSearch.PlaceholderColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.txtSearch.PlaceholderText = "بحث...";
             this.txtSearch.RightIcon = null;
-            this.txtSearch.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtSearch.Size = new System.Drawing.Size(333, 38);
             this.txtSearch.TabIndex = 3;
             this.txtSearch.TxtBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(46)))));
@@ -546,6 +557,33 @@
             this.toolTip1.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
             this.toolTip1.TooltipFont = new System.Drawing.Font("Segoe UI", 9F);
             // 
+            // btnAddCustomer
+            // 
+            this.btnAddCustomer.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnAddCustomer.BackColor = System.Drawing.Color.Transparent;
+            this.btnAddCustomer.BackgroundColor = System.Drawing.Color.Transparent;
+            this.btnAddCustomer.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.btnAddCustomer.BorderRadius = 3;
+            this.btnAddCustomer.BorderSize = 0;
+            this.btnAddCustomer.FlatAppearance.BorderSize = 0;
+            this.btnAddCustomer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAddCustomer.FocusBorderSize = 1;
+            this.btnAddCustomer.FocusColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.btnAddCustomer.ForeColor = System.Drawing.Color.White;
+            this.btnAddCustomer.Icon = global::Acc_Trede_winForms.Properties.Resources.Add;
+            this.btnAddCustomer.IconAlignment = System.Drawing.ContentAlignment.MiddleCenter;
+            this.btnAddCustomer.IconSize = new System.Drawing.Size(30, 30);
+            this.btnAddCustomer.Location = new System.Drawing.Point(217, 26);
+            this.btnAddCustomer.Margin = new System.Windows.Forms.Padding(4);
+            this.btnAddCustomer.Name = "btnAddCustomer";
+            this.btnAddCustomer.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
+            this.btnAddCustomer.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.All;
+            this.btnAddCustomer.ShowFocusBorder = true;
+            this.btnAddCustomer.Size = new System.Drawing.Size(46, 49);
+            this.btnAddCustomer.TabIndex = 8;
+            this.btnAddCustomer.TextColor = System.Drawing.Color.White;
+            this.btnAddCustomer.UseVisualStyleBackColor = false;
+            // 
             // ucCashier
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -596,5 +634,6 @@
         private Models.CTextBox txtCartName;
         private Models.CButton.CBtn btnAddHangingCart;
         private Models.CComboBox cmbClient;
+        private Models.CButton.CBtn btnAddCustomer;
     }
 }

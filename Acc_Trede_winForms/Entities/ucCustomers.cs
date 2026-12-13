@@ -29,10 +29,21 @@ namespace Acc_Trede_winForms.Entities
         clsCustomers_BLL _customer;
         private bool isActive = false;
         public event Action<string, int> ActionButtonClick;
+
+        private readonly Action<int> onAddRequest;
+
+        private bool autoAdd = false;
         public ucCustomers()
         {
             InitializeComponent();
             this.Resize += (s, e) => CenterAddPanel();
+        }
+        public ucCustomers(Action<int> onAddRequested=null)
+        {
+            InitializeComponent();
+            this.Resize += (s, e) => CenterAddPanel();
+            onAddRequest = onAddRequested;
+           autoAdd = true;
         }
         #endregion
 
@@ -43,10 +54,11 @@ namespace Acc_Trede_winForms.Entities
             pBottomInLoad();
             dgvLoad();
 
+            if (autoAdd) btnAdd.PerformClick();
         }
 
         #region Panel Add
-        private void pAddInLoad()
+        private void pAddInLoad()
         {
             pAdd.ApplyBorder(borderRadius: 10, b: true, t: true);
             pAdd.IstBackgroundDisabled=true;
@@ -89,6 +101,8 @@ namespace Acc_Trede_winForms.Entities
                 if (r.IsFailure)
                 { CMsgB.Show("خطأ", r.Error, showCancelButton: false); return; }
                 CMsgB.Show(this, "ناجح", "تم إضافة العميل بنجاح.", 0);
+
+                onAddRequest?.Invoke(_customer.CustomerID);
             }
             else // for update 
             {

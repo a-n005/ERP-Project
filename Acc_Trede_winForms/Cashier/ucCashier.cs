@@ -1,4 +1,5 @@
-﻿using Acc_Trede_winForms.Models.CMessageBox;
+﻿using Acc_Trede_winForms.Entities;
+using Acc_Trede_winForms.Models.CMessageBox;
 using Acc_Trede_winForms.Models.cPanel;
 using Acc_Trede_winForms.Models.cSuggestTextBox;
 using Acc_Trede_winForms.Properties;
@@ -32,6 +33,8 @@ namespace Acc_Trede_winForms.Cashier
             public string HoldTime { get; set; }
             public List<clsSalesInvoiceDetails_BLL> Items { get; set; } = new List<clsSalesInvoiceDetails_BLL>();
         }
+
+        public event EventHandler AddCustomerRequested;
 
         private decimal _discount = 0m;
         //private bool _isUpdatingDiscountText = false;
@@ -76,8 +79,8 @@ namespace Acc_Trede_winForms.Cashier
 
                     if (matchedProduct != null && requestedQty > matchedProduct.Quantity)
                     {
-                            CMsgB.Show(this, "", $"الكمية المتاحة في المخزون: {matchedProduct.Quantity}", 0);
-                            dgvCart.Grid.CurrentRow.Cells["Quantity"].Value = matchedProduct.Quantity;
+                        CMsgB.Show(this, "", $"الكمية المتاحة في المخزون: {matchedProduct.Quantity}", 0);
+                        dgvCart.Grid.CurrentRow.Cells["Quantity"].Value = matchedProduct.Quantity;
                     }
                 }
             };
@@ -128,15 +131,7 @@ namespace Acc_Trede_winForms.Cashier
         {
             pDetails.ApplyBorder(r: true);
 
-            var c = clsCustomers_BLL.GetAllCustomers();
-            if (c.IsFailure)
-                CMsgB.Show(this, "", c.Error, 0);
-            else
-                cmbClient.DataSource = c.Value;
-            cmbClient.DisplayMember = "CustomerName";
-            cmbClient.SubDisplayMember = "Phone";
-            cmbClient.ValueMember = "CustomerID";
-            cmbClient.PlaceholderText = "اختر العميل...";
+            cmbCustomerSet();
 
             dgvCart.Grid.CellValueChanged += (s, e) => UpdateDetails();
 
@@ -192,6 +187,7 @@ namespace Acc_Trede_winForms.Cashier
 
             btnAddInvoice.Click += (s, e) =>
             {
+                // ToDo print the invoice.
                 if (cart == null || cart.Count() <= 0)
                 { CMsgB.Show("خطاء", "لا يمكن طباعه فاتورة فارغة."); return; }
                 var invoice = new clsSalesInvoices_BLL();
@@ -206,6 +202,11 @@ namespace Acc_Trede_winForms.Cashier
                 var res = invoice.Create();
                 if (res.IsFailure) CMsgB.Show("", res.Error);
                 else CMsgB.Show(this, "", $"تم اضافه الفاتورة رقم {invoice.InvoiceID} بنجاح", 0);
+            };
+
+            btnAddCustomer.Click += (s, e) =>
+            {
+                AddCustomerRequested?.Invoke(this, EventArgs.Empty);
             };
         }
 
@@ -352,7 +353,28 @@ namespace Acc_Trede_winForms.Cashier
         #endregion
 
         #region Helpers
+        private void cmbCustomerSet()
+        {
+            var c = clsCustomers_BLL.GetAllCustomers();
+            if (c.IsFailure)
+                CMsgB.Show(this, "", c.Error, 0);
+            else
+                cmbClient.DataSource = c.Value;
+            cmbClient.DisplayMember = "CustomerName";
+            cmbClient.SubDisplayMember = "Phone";
+            cmbClient.ValueMember = "CustomerID";
+            cmbClient.PlaceholderText = "اختر العميل...";
 
+        }
+        public void refreshCustomer(int? CustomerId = null)
+        {
+            var c = clsCustomers_BLL.GetAllCustomers();
+            if (c.IsFailure)
+                CMsgB.Show(this, "", c.Error, 0);
+            else
+                cmbClient.DataSource = c.Value;
+            if (CustomerId != null) cmbClient.SelectedValue = CustomerId;
+        }
         private void ToHideColumns(DataGridView g, params string[] colsToHide)
         {
             foreach (string colName in colsToHide)
@@ -506,5 +528,7 @@ namespace Acc_Trede_winForms.Cashier
             }
         }
         #endregion
+
+
     }
 }
