@@ -34,7 +34,7 @@ namespace Acc_Trede_winForms_Buisness.Validation.Sales
 
             // Amount validtion
             RuleFor(x => x.TotalAmount)
-                .LessThanOrEqualTo(0)
+                .GreaterThan(0)
                 .WithMessage("إجمالي الفاتورة يجب أن يكون أكبر من صفر.");
 
             RuleFor(x => x.Discount)
@@ -54,7 +54,7 @@ namespace Acc_Trede_winForms_Buisness.Validation.Sales
                 .GreaterThanOrEqualTo(0).WithMessage("لا يمكن أن تكون قيمة الدفع سالبة.");
 
             RuleFor(x => x)
-                .Must(x => (x.CashAmount + x.CardAmount) <= x.NetAmount)
+                .Must(x => (x.CashAmount + x.CardAmount) <= x.TotalAmount)
                 .WithMessage("المبلغ المدفوع أكبر من صافي الفاتورة.");
 
             // invoice num validation 

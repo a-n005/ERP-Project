@@ -4,6 +4,8 @@ using Acc_Trede_winForms.Models.cPanel;
 using Acc_Trede_winForms.Models.cSuggestTextBox;
 using Acc_Trede_winForms.Properties;
 using Acc_Trede_winForms_Buisness.Entities;
+using Acc_Trede_winForms_Buisness.Global;
+using Acc_Trede_winForms_Buisness.Global.PDF;
 using Acc_Trede_winForms_Buisness.Inventory;
 using Acc_Trede_winForms_Buisness.Sales;
 using System;
@@ -11,6 +13,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading;
@@ -192,16 +195,32 @@ namespace Acc_Trede_winForms.Cashier
                 { CMsgB.Show("خطاء", "لا يمكن طباعه فاتورة فارغة."); return; }
                 var invoice = new clsSalesInvoices_BLL();
                 invoice.SalesCart.AddRange(cart);
-                invoice.TotalAmount = Convert.ToDecimal(lblTotal.Text);
+                invoice.TotalAmount = Convert.ToDecimal(lblNetTotal.Text);
                 invoice.Discount = decimal.TryParse(txtDiscount.Text, out decimal parsedDiscount) ? parsedDiscount : 0m;
                 invoice.TaxAmount = Convert.ToDecimal(lblTax.Text);
+                invoice.Date = DateTime.Now;
+                invoice.InvoiceNumber = Helper.Generate(12, DateTime.Now, "SIV");
 
-                invoice.CashAmount = Convert.ToDecimal(lblNetTotal.Text); // check later how to make with this 
+                invoice.CashAmount = invoice.TotalAmount; // check later how to make with this 
                 var customer = cmbClient.SelectedItem as clsCustomers_BLL;
                 invoice.CustomerID = customer?.CustomerID ?? null;
                 var res = invoice.Create();
                 if (res.IsFailure) CMsgB.Show("", res.Error);
-                else CMsgB.Show(this, "", $"تم اضافه الفاتورة رقم {invoice.InvoiceID} بنجاح", 0);
+                else
+                {
+                    CMsgB.Show(this, "", $"تم اضافه الفاتورة رقم {invoice.InvoiceID} بنجاح", 0);
+                    var ip = new InvoicesToPdf();
+                    string pdfPath = ip.GenerateInvoicePdf(invoice, Path.Combine(Application.StartupPath, "SalesInvoices"),"anas store", "158879465284");
+
+                    // 1. فتح الفاتورة للمعاينة أو الطباعة
+                    System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo
+                    {
+                        FileName = pdfPath,
+                        UseShellExecute = true
+                    });
+                    cart.Clear();
+                    cmbClient.Clear();
+                }
             };
 
             btnAddCustomer.Click += (s, e) =>

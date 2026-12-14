@@ -22,7 +22,7 @@ namespace Acc_Trede_winForms_Buisness.Sales
 
         #region Properties
         public int InvoiceID { get; set; }
-        public string InvoiceNumber { get; set; }
+        public string InvoiceNumber { get; set; } 
         public DateTime Date { get; set; }
         public int CreatedBy { get; private set; }
         public int? CustomerID { get; set; }
@@ -89,7 +89,7 @@ namespace Acc_Trede_winForms_Buisness.Sales
             Result r = new clsSalesValidator().Validate(this).ToResult();
             if (r.IsFailure)
                 return r;
-            // make helper method to create a num 
+            // ToDo make helper method to create a num 
             Result<int> res = clsSalesInvoices_DAL.InsertSalesInvoice(
                 this.InvoiceNumber,
                 this.CreatedBy,

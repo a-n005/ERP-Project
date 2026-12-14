@@ -119,5 +119,25 @@ namespace Acc_Trede_winForms_Buisness.Global
         }
 
         #endregion
-    }
+
+        #region Create Invoices Number
+        public static string Generate(int sequenceNumber, DateTime invoiceDate, string prefix = "INV")
+        {
+            if (string.IsNullOrWhiteSpace(prefix))
+                throw new ArgumentException("Prefix cannot be empty.", nameof(prefix));
+
+            if (sequenceNumber <= 0)
+                throw new ArgumentOutOfRangeException(nameof(sequenceNumber), "Sequence number must be greater than zero.");
+
+            string datePart = invoiceDate.ToString("yyyyMMdd");
+            string sequencePart = sequenceNumber.ToString("D6"); // مثال: 000001
+
+            return $"{prefix.Trim().ToUpperInvariant()}-{datePart}-{sequencePart}";
+        }
+
+    // مثال استخدام:
+    // string invoiceNo = InvoiceNumberGenerator.Generate(42, new DateTime(2026, 12, 14));
+    // النتيجة: INV-20261214-000042
+    #endregion
+}
 }
