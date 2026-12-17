@@ -94,5 +94,30 @@ namespace Acc_Trede_winForms_DataAccess.Entities
                 }
             }
         }
+        public static Result ReactivationSupplier(int supplierID)
+        {
+            string query = @"UPDATE Suppliers 
+                     SET IsActive = 1 
+                     WHERE SupplierID = @SupplierID";
+
+            using (SqlConnection conn = new SqlConnection(clsDataAccessSettings.ConnectionString))
+            {
+                using (SqlCommand cmd = new SqlCommand(query, conn))
+                {
+                    cmd.Parameters.AddWithValue("@SupplierID", supplierID);
+
+                    try
+                    {
+                        conn.Open();
+                        int rowsAffected = cmd.ExecuteNonQuery();
+                        return (rowsAffected > 0) ? Result.Success() : Result.Failure($"لم يتم تحديث بيانات المستخدم رقم ({supplierID})، قد يكون المعرف غير موجود.");
+                    }
+                    catch (Exception ex)
+                    {
+                        return Result.Failure($"خطأ في الاتصال بقاعدة البيانات: {ex.Message}");
+                    }
+                }
+            }
+        }
     }
 }

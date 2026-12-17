@@ -37,7 +37,7 @@
             this.cBtn7 = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.cBtn6 = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.cBtn5 = new Acc_Trede_winForms.Models.CButton.CBtn();
-            this.cBtn4 = new Acc_Trede_winForms.Models.CButton.CBtn();
+            this.btnSuppliers = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.btnCustomers = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.btnCashier = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.btnHide = new Acc_Trede_winForms.Models.CButton.CBtn();
@@ -89,7 +89,7 @@
             this.pList.Controls.Add(this.cBtn7);
             this.pList.Controls.Add(this.cBtn6);
             this.pList.Controls.Add(this.cBtn5);
-            this.pList.Controls.Add(this.cBtn4);
+            this.pList.Controls.Add(this.btnSuppliers);
             this.pList.Controls.Add(this.btnCustomers);
             this.pList.Controls.Add(this.btnCashier);
             this.pList.Controls.Add(this.btnHide);
@@ -196,34 +196,36 @@
             this.cBtn5.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
             this.cBtn5.UseVisualStyleBackColor = false;
             // 
-            // cBtn4
+            // btnSuppliers
             // 
-            this.cBtn4.BackColor = System.Drawing.Color.Transparent;
-            this.cBtn4.BackgroundColor = System.Drawing.Color.Transparent;
-            this.cBtn4.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.cBtn4.BorderRadius = 3;
-            this.cBtn4.BorderSize = 2;
-            this.cBtn4.Dock = System.Windows.Forms.DockStyle.Top;
-            this.cBtn4.FlatAppearance.BorderSize = 0;
-            this.cBtn4.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cBtn4.FocusBorderSize = 1;
-            this.cBtn4.FocusColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.cBtn4.Font = new System.Drawing.Font("Simplified Arabic", 15.75F, System.Drawing.FontStyle.Bold);
-            this.cBtn4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.cBtn4.Icon = null;
-            this.cBtn4.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
-            this.cBtn4.IconSize = new System.Drawing.Size(30, 30);
-            this.cBtn4.Location = new System.Drawing.Point(0, 156);
-            this.cBtn4.Margin = new System.Windows.Forms.Padding(4);
-            this.cBtn4.Name = "cBtn4";
-            this.cBtn4.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
-            this.cBtn4.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.cBtn4.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.Bottom;
-            this.cBtn4.ShowFocusBorder = true;
-            this.cBtn4.Size = new System.Drawing.Size(257, 52);
-            this.cBtn4.TabIndex = 3;
-            this.cBtn4.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.cBtn4.UseVisualStyleBackColor = false;
+            this.btnSuppliers.BackColor = System.Drawing.Color.Transparent;
+            this.btnSuppliers.BackgroundColor = System.Drawing.Color.Transparent;
+            this.btnSuppliers.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.btnSuppliers.BorderRadius = 3;
+            this.btnSuppliers.BorderSize = 2;
+            this.btnSuppliers.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnSuppliers.FlatAppearance.BorderSize = 0;
+            this.btnSuppliers.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSuppliers.FocusBorderSize = 1;
+            this.btnSuppliers.FocusColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.btnSuppliers.Font = new System.Drawing.Font("Simplified Arabic", 15.75F, System.Drawing.FontStyle.Bold);
+            this.btnSuppliers.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.btnSuppliers.Icon = global::Acc_Trede_winForms.Properties.Resources.Suppliers;
+            this.btnSuppliers.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnSuppliers.IconSize = new System.Drawing.Size(30, 30);
+            this.btnSuppliers.Location = new System.Drawing.Point(0, 156);
+            this.btnSuppliers.Margin = new System.Windows.Forms.Padding(4);
+            this.btnSuppliers.Name = "btnSuppliers";
+            this.btnSuppliers.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
+            this.btnSuppliers.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+            this.btnSuppliers.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.Bottom;
+            this.btnSuppliers.ShowFocusBorder = true;
+            this.btnSuppliers.Size = new System.Drawing.Size(257, 52);
+            this.btnSuppliers.TabIndex = 3;
+            this.btnSuppliers.Text = "الموردين";
+            this.btnSuppliers.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.btnSuppliers.UseVisualStyleBackColor = false;
+            this.btnSuppliers.Click += new System.EventHandler(this.btnSuppliers_Click);
             // 
             // btnCustomers
             // 
@@ -476,7 +478,7 @@
         private Models.CButton.CBtn cBtn7;
         private Models.CButton.CBtn cBtn6;
         private Models.CButton.CBtn cBtn5;
-        private Models.CButton.CBtn cBtn4;
+        private Models.CButton.CBtn btnSuppliers;
         private Models.CButton.CBtn btnCustomers;
         private Models.CButton.CBtn btnCashier;
     }

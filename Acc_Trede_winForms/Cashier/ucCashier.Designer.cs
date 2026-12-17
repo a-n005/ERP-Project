@@ -40,6 +40,7 @@
             this.btnReturnCart = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.dgvCart = new Acc_Trede_winForms.Models.CDGV.CDGV();
             this.pDetails = new Acc_Trede_winForms.Models.cPanel.cPanel();
+            this.btnAddCustomer = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.cmbClient = new Acc_Trede_winForms.Models.CComboBox();
             this.btnAddInvoice = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.txtDiscount = new Acc_Trede_winForms.Models.CTextBox();
@@ -55,7 +56,6 @@
             this.btnReturn = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.btnAdd = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.toolTip1 = new Acc_Trede_winForms.Models.CToolTip.CToolTip();
-            this.btnAddCustomer = new Acc_Trede_winForms.Models.CButton.CBtn();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.pCarts.SuspendLayout();
             this.pDetails.SuspendLayout();
@@ -256,6 +256,33 @@
             this.pDetails.Name = "pDetails";
             this.pDetails.Size = new System.Drawing.Size(267, 464);
             this.pDetails.TabIndex = 3;
+            // 
+            // btnAddCustomer
+            // 
+            this.btnAddCustomer.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnAddCustomer.BackColor = System.Drawing.Color.Transparent;
+            this.btnAddCustomer.BackgroundColor = System.Drawing.Color.Transparent;
+            this.btnAddCustomer.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.btnAddCustomer.BorderRadius = 3;
+            this.btnAddCustomer.BorderSize = 0;
+            this.btnAddCustomer.FlatAppearance.BorderSize = 0;
+            this.btnAddCustomer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAddCustomer.FocusBorderSize = 1;
+            this.btnAddCustomer.FocusColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.btnAddCustomer.ForeColor = System.Drawing.Color.White;
+            this.btnAddCustomer.Icon = global::Acc_Trede_winForms.Properties.Resources.Add;
+            this.btnAddCustomer.IconAlignment = System.Drawing.ContentAlignment.MiddleCenter;
+            this.btnAddCustomer.IconSize = new System.Drawing.Size(30, 30);
+            this.btnAddCustomer.Location = new System.Drawing.Point(217, 26);
+            this.btnAddCustomer.Margin = new System.Windows.Forms.Padding(4);
+            this.btnAddCustomer.Name = "btnAddCustomer";
+            this.btnAddCustomer.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
+            this.btnAddCustomer.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.All;
+            this.btnAddCustomer.ShowFocusBorder = true;
+            this.btnAddCustomer.Size = new System.Drawing.Size(46, 49);
+            this.btnAddCustomer.TabIndex = 8;
+            this.btnAddCustomer.TextColor = System.Drawing.Color.White;
+            this.btnAddCustomer.UseVisualStyleBackColor = false;
             // 
             // cmbClient
             // 
@@ -556,33 +583,6 @@
             this.toolTip1.OwnerDraw = true;
             this.toolTip1.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
             this.toolTip1.TooltipFont = new System.Drawing.Font("Segoe UI", 9F);
-            // 
-            // btnAddCustomer
-            // 
-            this.btnAddCustomer.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnAddCustomer.BackColor = System.Drawing.Color.Transparent;
-            this.btnAddCustomer.BackgroundColor = System.Drawing.Color.Transparent;
-            this.btnAddCustomer.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.btnAddCustomer.BorderRadius = 3;
-            this.btnAddCustomer.BorderSize = 0;
-            this.btnAddCustomer.FlatAppearance.BorderSize = 0;
-            this.btnAddCustomer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAddCustomer.FocusBorderSize = 1;
-            this.btnAddCustomer.FocusColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.btnAddCustomer.ForeColor = System.Drawing.Color.White;
-            this.btnAddCustomer.Icon = global::Acc_Trede_winForms.Properties.Resources.Add;
-            this.btnAddCustomer.IconAlignment = System.Drawing.ContentAlignment.MiddleCenter;
-            this.btnAddCustomer.IconSize = new System.Drawing.Size(30, 30);
-            this.btnAddCustomer.Location = new System.Drawing.Point(217, 26);
-            this.btnAddCustomer.Margin = new System.Windows.Forms.Padding(4);
-            this.btnAddCustomer.Name = "btnAddCustomer";
-            this.btnAddCustomer.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
-            this.btnAddCustomer.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.All;
-            this.btnAddCustomer.ShowFocusBorder = true;
-            this.btnAddCustomer.Size = new System.Drawing.Size(46, 49);
-            this.btnAddCustomer.TabIndex = 8;
-            this.btnAddCustomer.TextColor = System.Drawing.Color.White;
-            this.btnAddCustomer.UseVisualStyleBackColor = false;
             // 
             // ucCashier
             // 

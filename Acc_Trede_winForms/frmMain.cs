@@ -159,6 +159,8 @@ namespace Acc_Trede_winForms
             cashierScreen.AddCustomerRequested -= (s, ev) => AddCustomerR();
             cashierScreen.AddCustomerRequested += (s, ev) => AddCustomerR();
         }
+        private void btnSuppliers_Click(object sender, EventArgs e) =>
+            ShowScreen(new ucSuppliers(), "suppliers");
         private void btnHide_Click(object sender, EventArgs e)
         {
             if (pList.Size.Width == 193)

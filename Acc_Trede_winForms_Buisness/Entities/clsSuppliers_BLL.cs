@@ -28,8 +28,8 @@ namespace Acc_Trede_winForms.Entities
         public string TaxNumber { get; set; }
         // current balance add later
         public string Phone { get; set; }
-        public DateTime CreatedAt { get; set; }
         public bool IsActive { get; set; }
+        public DateTime CreatedAt { get; set; }
         public int CreatedBy { get; set; }
         public int? UpdatedBy { get; set; }
         public DateTime? LastUpdated { get; set; }
@@ -85,7 +85,8 @@ namespace Acc_Trede_winForms.Entities
             }
             return Result.Failure("خطأ: لم يتم تحديد وضع الحفظ المناسب!");
         }
-        public Result DeleteSupplier(int SupplierID) => clsSuppliers_DAL.DeleteSupplierSoft(SupplierID);
+        public Result Delete() => clsSuppliers_DAL.DeleteSupplierSoft(this.SupplierID);
+        public Result Reactivation() => clsSuppliers_DAL.ReactivationSupplier(this.SupplierID);
         #endregion
 
         #region Data Retrieval (Queries)
