@@ -33,10 +33,11 @@
             this.panel1 = new System.Windows.Forms.Panel();
             this.lblTime = new System.Windows.Forms.Label();
             this.pList = new System.Windows.Forms.Panel();
-            this.pScreen = new System.Windows.Forms.Panel();
             this.cBtn7 = new Acc_Trede_winForms.Models.CButton.CBtn();
-            this.cBtn6 = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.cBtn5 = new Acc_Trede_winForms.Models.CButton.CBtn();
+            this.pScreen = new System.Windows.Forms.Panel();
+            this.cBtn2 = new Acc_Trede_winForms.Models.CButton.CBtn();
+            this.cBtn6 = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.btnSuppliers = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.btnCustomers = new Acc_Trede_winForms.Models.CButton.CBtn();
             this.btnCashier = new Acc_Trede_winForms.Models.CButton.CBtn();
@@ -86,6 +87,7 @@
             // pList
             // 
             this.pList.BackColor = System.Drawing.Color.Transparent;
+            this.pList.Controls.Add(this.cBtn2);
             this.pList.Controls.Add(this.cBtn7);
             this.pList.Controls.Add(this.cBtn6);
             this.pList.Controls.Add(this.cBtn5);
@@ -99,15 +101,6 @@
             this.pList.Name = "pList";
             this.pList.Size = new System.Drawing.Size(257, 526);
             this.pList.TabIndex = 10;
-            // 
-            // pScreen
-            // 
-            this.pScreen.BackColor = System.Drawing.Color.Transparent;
-            this.pScreen.Location = new System.Drawing.Point(0, 28);
-            this.pScreen.Margin = new System.Windows.Forms.Padding(4);
-            this.pScreen.Name = "pScreen";
-            this.pScreen.Size = new System.Drawing.Size(743, 526);
-            this.pScreen.TabIndex = 7;
             // 
             // cBtn7
             // 
@@ -135,37 +128,9 @@
             this.cBtn7.ShowFocusBorder = true;
             this.cBtn7.Size = new System.Drawing.Size(257, 52);
             this.cBtn7.TabIndex = 6;
+            this.cBtn7.Text = "المشتريات";
             this.cBtn7.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
             this.cBtn7.UseVisualStyleBackColor = false;
-            // 
-            // cBtn6
-            // 
-            this.cBtn6.BackColor = System.Drawing.Color.Transparent;
-            this.cBtn6.BackgroundColor = System.Drawing.Color.Transparent;
-            this.cBtn6.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.cBtn6.BorderRadius = 3;
-            this.cBtn6.BorderSize = 2;
-            this.cBtn6.Dock = System.Windows.Forms.DockStyle.Top;
-            this.cBtn6.FlatAppearance.BorderSize = 0;
-            this.cBtn6.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cBtn6.FocusBorderSize = 1;
-            this.cBtn6.FocusColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.cBtn6.Font = new System.Drawing.Font("Simplified Arabic", 15.75F, System.Drawing.FontStyle.Bold);
-            this.cBtn6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.cBtn6.Icon = null;
-            this.cBtn6.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
-            this.cBtn6.IconSize = new System.Drawing.Size(30, 30);
-            this.cBtn6.Location = new System.Drawing.Point(0, 260);
-            this.cBtn6.Margin = new System.Windows.Forms.Padding(4);
-            this.cBtn6.Name = "cBtn6";
-            this.cBtn6.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
-            this.cBtn6.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.cBtn6.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.Bottom;
-            this.cBtn6.ShowFocusBorder = true;
-            this.cBtn6.Size = new System.Drawing.Size(257, 52);
-            this.cBtn6.TabIndex = 5;
-            this.cBtn6.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
-            this.cBtn6.UseVisualStyleBackColor = false;
             // 
             // cBtn5
             // 
@@ -184,6 +149,7 @@
             this.cBtn5.Icon = null;
             this.cBtn5.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
             this.cBtn5.IconSize = new System.Drawing.Size(30, 30);
+            this.cBtn5.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.cBtn5.Location = new System.Drawing.Point(0, 208);
             this.cBtn5.Margin = new System.Windows.Forms.Padding(4);
             this.cBtn5.Name = "cBtn5";
@@ -193,8 +159,79 @@
             this.cBtn5.ShowFocusBorder = true;
             this.cBtn5.Size = new System.Drawing.Size(257, 52);
             this.cBtn5.TabIndex = 4;
+            this.cBtn5.Text = "المنتجات";
             this.cBtn5.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
             this.cBtn5.UseVisualStyleBackColor = false;
+            // 
+            // pScreen
+            // 
+            this.pScreen.BackColor = System.Drawing.Color.Transparent;
+            this.pScreen.Location = new System.Drawing.Point(0, 28);
+            this.pScreen.Margin = new System.Windows.Forms.Padding(4);
+            this.pScreen.Name = "pScreen";
+            this.pScreen.Size = new System.Drawing.Size(743, 526);
+            this.pScreen.TabIndex = 7;
+            // 
+            // cBtn2
+            // 
+            this.cBtn2.BackColor = System.Drawing.Color.Transparent;
+            this.cBtn2.BackgroundColor = System.Drawing.Color.Transparent;
+            this.cBtn2.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.cBtn2.BorderRadius = 3;
+            this.cBtn2.BorderSize = 2;
+            this.cBtn2.Dock = System.Windows.Forms.DockStyle.Top;
+            this.cBtn2.FlatAppearance.BorderSize = 0;
+            this.cBtn2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cBtn2.FocusBorderSize = 1;
+            this.cBtn2.FocusColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.cBtn2.Font = new System.Drawing.Font("Simplified Arabic", 15.75F, System.Drawing.FontStyle.Bold);
+            this.cBtn2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.cBtn2.Icon = global::Acc_Trede_winForms.Properties.Resources.Wallet;
+            this.cBtn2.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
+            this.cBtn2.IconSize = new System.Drawing.Size(30, 30);
+            this.cBtn2.Location = new System.Drawing.Point(0, 364);
+            this.cBtn2.Margin = new System.Windows.Forms.Padding(4);
+            this.cBtn2.Name = "cBtn2";
+            this.cBtn2.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
+            this.cBtn2.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+            this.cBtn2.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.Bottom;
+            this.cBtn2.ShowFocusBorder = true;
+            this.cBtn2.Size = new System.Drawing.Size(257, 52);
+            this.cBtn2.TabIndex = 7;
+            this.cBtn2.Text = "الماليه";
+            this.cBtn2.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.cBtn2.UseVisualStyleBackColor = false;
+            // 
+            // cBtn6
+            // 
+            this.cBtn6.BackColor = System.Drawing.Color.Transparent;
+            this.cBtn6.BackgroundColor = System.Drawing.Color.Transparent;
+            this.cBtn6.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.cBtn6.BorderRadius = 3;
+            this.cBtn6.BorderSize = 2;
+            this.cBtn6.Dock = System.Windows.Forms.DockStyle.Top;
+            this.cBtn6.FlatAppearance.BorderSize = 0;
+            this.cBtn6.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cBtn6.FocusBorderSize = 1;
+            this.cBtn6.FocusColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.cBtn6.Font = new System.Drawing.Font("Simplified Arabic", 15.75F, System.Drawing.FontStyle.Bold);
+            this.cBtn6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.cBtn6.Icon = global::Acc_Trede_winForms.Properties.Resources.Username;
+            this.cBtn6.IconAlignment = System.Drawing.ContentAlignment.MiddleLeft;
+            this.cBtn6.IconSize = new System.Drawing.Size(30, 30);
+            this.cBtn6.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.cBtn6.Location = new System.Drawing.Point(0, 260);
+            this.cBtn6.Margin = new System.Windows.Forms.Padding(4);
+            this.cBtn6.Name = "cBtn6";
+            this.cBtn6.OnHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(129)))), ((int)(((byte)(240)))));
+            this.cBtn6.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+            this.cBtn6.SelectedBorderSide = Acc_Trede_winForms.Models.CButton.CBtn.BorderSide.Bottom;
+            this.cBtn6.ShowFocusBorder = true;
+            this.cBtn6.Size = new System.Drawing.Size(257, 52);
+            this.cBtn6.TabIndex = 5;
+            this.cBtn6.Text = "المستخدمين";
+            this.cBtn6.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(92)))), ((int)(((byte)(231)))));
+            this.cBtn6.UseVisualStyleBackColor = false;
             // 
             // btnSuppliers
             // 
@@ -481,5 +518,6 @@
         private Models.CButton.CBtn btnSuppliers;
         private Models.CButton.CBtn btnCustomers;
         private Models.CButton.CBtn btnCashier;
+        private Models.CButton.CBtn cBtn2;
     }
 }

@@ -28,7 +28,7 @@ namespace Acc_Trede_winForms_DataAccess.Entities
                     try
                     {
                         conn.Open();
-                        object res = cmd.ExecuteScalar();
+                        object res = cmd.ExecuteNonQuery();
 
                         newID = (res != null) && int.TryParse(res.ToString(), out int ID) ? ID : -1;
                     }

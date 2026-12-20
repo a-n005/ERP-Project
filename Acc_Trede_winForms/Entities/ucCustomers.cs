@@ -28,7 +28,6 @@ namespace Acc_Trede_winForms.Entities
         List<clsCustomers_BLL> _originalCustomersList = new List<clsCustomers_BLL>();
         clsCustomers_BLL _customer;
         private bool isActive = false;
-        public event Action<string, int> ActionButtonClick;
 
         private readonly Action<int> onAddRequest;
 

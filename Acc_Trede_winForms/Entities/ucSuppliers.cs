@@ -27,6 +27,7 @@ namespace Acc_Trede_winForms.Entities
         public ucSuppliers()
         {
             InitializeComponent();
+            this.Resize += (s, e) => CenterAddPanel();
         }
 
         #endregion
@@ -35,7 +36,7 @@ namespace Acc_Trede_winForms.Entities
         {
             pAddInLoad();
             pTopInLoad();
-            // pBottomInLoad();
+            pBottomInLoad();
 
             dgvLoad();
         }
@@ -113,6 +114,17 @@ namespace Acc_Trede_winForms.Entities
         {
             ResetAndCloseAddPanel();
         }
+        #endregion
+
+        #region Panel Bottom
+
+        private void pBottomInLoad()
+        {
+            pBottom.Paint += (s, e) => pAdd.p_Paint(pBottom, e, t: true);
+        }
+
+        private void refreshRecords() => lblRecords.Text = dgvSuppliers.Count > 0 ? $"الموردين: {dgvSuppliers.Count}" : "الموردين: 0";
+
         #endregion
 
         #region Panel Top
@@ -248,11 +260,6 @@ namespace Acc_Trede_winForms.Entities
 
         #endregion
 
-        #region Panel Bottom
-        private void refreshRecords() => lblRecords.Text = dgvSuppliers.Count > 0 ? $"الموردين: {dgvSuppliers.Count}" : "الموردين: 0";
-
-        #endregion
-
         #region Helper
 
         private void ResetAndCloseAddPanel()
@@ -355,6 +362,16 @@ namespace Acc_Trede_winForms.Entities
             SetDGVLayout(dgvSuppliers.Grid);
             refreshRecords();
             dgvSuppliers.UpdateScrollBar();
+        }
+        private void CenterAddPanel()
+        {
+            if (pAdd != null && pAdd.Parent != null)
+            {
+                int x = (pAdd.Parent.ClientSize.Width - pAdd.Width) / 2;
+                int y = (pAdd.Parent.ClientSize.Height - pAdd.Height) / 2;
+
+                pAdd.Location = new Point(Math.Max(0, x), Math.Max(0, y));
+            }
         }
         #endregion
 
